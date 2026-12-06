@@ -255,5 +255,4 @@ Issues: https://github.com/giovantenne/awning/issues/new
 
 ## ❤️ Donations
 
-- Lightning: `cg@pos.btcpayserver.it`
-- On-chain: `bc1qdx6r7z2c2dtdfa2tn9a2u4rc3g5myyfquqq97x`
+- On-chain: `bc1qztcnu5yshldaethwyer3vcrr0m72hfx9v0mm9e`
